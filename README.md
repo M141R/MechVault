@@ -5,7 +5,8 @@ real server-side authentication and admin-approved account creation.
 
 ## Stack
 
-- **Astro** (SSR) + `@astrojs/vercel` (serverless) → deployed on **Vercel**
+- **Astro** (SSR) — runs as a standalone Node server (`@astrojs/node`)
+- **@astrojs/vercel** adapter is in the repo for a Vercel build; not deployed right now
 - **Better Auth** — username + password login, admin plugin
 - **Drizzle ORM** + **Neon Postgres** — users, sessions, accounts
 - **Cloudflare R2** — books / syllabus / paper-scan images behind the auth check
@@ -48,7 +49,9 @@ real server-side authentication and admin-approved account creation.
    npm run dev
    ```
 
-## Vercel deployment
+## Deploying (not currently deployed)
+
+No live instance right now. The Vercel build is kept for when it is redeployed:
 
 1. Push the repo to GitHub and import it in Vercel.
 2. Build command: `npm run build` (default). The output adapter is `@astrojs/vercel`.
